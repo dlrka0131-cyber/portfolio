@@ -4,8 +4,8 @@ import { MessageCircleHeart, ShieldCheck, Sparkles, Repeat } from 'lucide-react'
 const THEMES = [
   {
     icon: ShieldCheck,
-    title: 'AI도 틀릴 수 있다는 걸 배웠어요',
-    body: '"AI는 항상 정확하지 않고, 가짜를 말하는지 판단하려면 더 배우고 잘 활용해야 한다"는 비판적 시각이 가장 많이 나왔어요.',
+    title: '"AI도 틀릴 수 있다"를 처음 알았어요',
+    body: '평소 AI를 자주 쓰며 다 맞는 줄 믿던 아이들이 "AI를 완전히 믿지 말고 내가 확인하겠다"고 스스로 다짐했어요. 가장 많이 나온 이야기입니다.',
   },
   {
     icon: Sparkles,
@@ -15,14 +15,14 @@ const THEMES = [
   {
     icon: Repeat,
     title: '"또 하고 싶어요, 후배에게도 추천해요"',
-    body: '직접 코딩하고 AI를 써 본 경험이 재미와 자신감으로 이어져, 6학년에도 이어지길 바라는 목소리가 많았어요.',
+    body: '직접 코딩하고 AI를 체험한 경험이 재미와 자신감으로 이어져, 내년에도 이어지길 바라는 목소리가 많았어요.',
   },
 ];
 
 const QUOTES = [
   '인공지능을 바꾸는 것은 우리고, 우리가 먼저 인공지능을 잘 활용해야 한다는 것을 배웠다.',
+  '앞으로는 AI에게 의존하지 않고, AI가 알려준 정보가 확실한지 내가 확인해 볼 것이다.',
   '다른 인공지능 수업과는 달리, 아이들의 눈높이에 맞는 설명을 해 주셔서 후배들에게도 강력 추천한다.',
-  '전학을 와서 이런 좋은 경험을 할 수 있어서 이 수업이 자꾸만 기다려졌다.',
 ];
 
 export const PadletSummary: React.FC = () => (
@@ -31,7 +31,7 @@ export const PadletSummary: React.FC = () => (
       <MessageCircleHeart className="w-7 h-7 text-[#FF5A4D]" />
       <div>
         <h3 className="text-xl sm:text-2xl font-black text-[#2D2826]">마지막 수업을 마치며 · 한눈에 보기</h3>
-        <p className="text-xs sm:text-sm font-bold text-[#7A6B63]">5학년 AI 캠프(8차시) 학생 24명이 패들릿에 남긴 후기 요약 · 2026.12</p>
+        <p className="text-xs sm:text-sm font-bold text-[#7A6B63]">5학년 AI 캠프(8차시) 8개 반 학생 48명이 패들릿에 남긴 후기 요약 · 2026.12</p>
       </div>
     </div>
 
