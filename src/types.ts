@@ -91,7 +91,8 @@ export interface Testimonial {
   grade: string;
   content: string;
   avatarUrl: string;
-  rating: number;
+  year: number;
+  rating?: number;
   courseTaken: string;
 }
 
