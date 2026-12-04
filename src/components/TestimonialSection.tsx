@@ -1,5 +1,6 @@
 import React from 'react';
 import { TESTIMONIALS_DATA } from '../data/testimonialData';
+import { PadletSummary } from './PadletSummary';
 import { Star, Heart, Award } from 'lucide-react';
 
 export const TestimonialSection: React.FC = () => {
@@ -20,6 +21,8 @@ export const TestimonialSection: React.FC = () => {
             화성 솔빛초등학교 5학년 학생들이 김정이 강사의 AI·코딩 수업을 함께하며 작성한 솔직하고 생생한 소감입니다.
           </p>
         </div>
+
+        <PadletSummary />
 
         {/* Testimonials Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
