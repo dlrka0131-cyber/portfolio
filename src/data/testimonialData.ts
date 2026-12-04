@@ -284,16 +284,6 @@ export const TESTIMONIALS_2026: Testimonial[] = [
     courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
   },
   {
-    id: "s26-19",
-    year: 2026,
-    name: "남서후 학생",
-    role: '학생',
-    grade: '솔빛초등학교 5학년',
-    content: "코딩 수업을 배우고 AI 인공지능을 알았는데 너무 어렵지 않고 재미있었다는 걸 알았다.",
-    avatarUrl: 'https://api.dicebear.com/7.x/fun-emoji/svg?seed=S26-19&backgroundColor=ffd5dc&eyes=closed,closed2,cute,love,stars,wink,wink2,glasses&mouth=cute,kissHeart,lilSmile,shy,smileLol,smileTeeth,tongueOut,wideSmile',
-    courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
-  },
-  {
     id: "s26-20",
     year: 2026,
     name: "송준서 학생",
@@ -301,26 +291,6 @@ export const TESTIMONIALS_2026: Testimonial[] = [
     grade: '솔빛초등학교 5학년',
     content: "처음에는 인공지능을 코딩하는 게 쉽고 AI는 다 맞는 정답을 알려주는 줄 알았다. 근데 직접 코딩해보니 인공지능을 개발하고 코딩하는 게 어렵다고 느꼈고 인공지능이 알려준 정답이 맞지 않을 수도 있다는 걸 알았다.",
     avatarUrl: 'https://api.dicebear.com/7.x/fun-emoji/svg?seed=S26-20&backgroundColor=b6e3f4&eyes=closed,closed2,cute,love,stars,wink,wink2,glasses&mouth=cute,kissHeart,lilSmile,shy,smileLol,smileTeeth,tongueOut,wideSmile',
-    courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
-  },
-  {
-    id: "s26-21",
-    year: 2026,
-    name: "김재현 학생",
-    role: '학생',
-    grade: '솔빛초등학교 5학년',
-    content: "저는 선생님과 컴퓨터에 대해 공부하며 인공지능은 거짓과 진실을 말한다는 것을 알게 되었습니다. AI를 이용해 AI 체험 놀이터부터 AI 윤리까지 알 수 있어서 재미있었습니다.",
-    avatarUrl: 'https://api.dicebear.com/7.x/fun-emoji/svg?seed=S26-21&backgroundColor=ffdfbf&eyes=closed,closed2,cute,love,stars,wink,wink2,glasses&mouth=cute,kissHeart,lilSmile,shy,smileLol,smileTeeth,tongueOut,wideSmile',
-    courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
-  },
-  {
-    id: "s26-22",
-    year: 2026,
-    name: "박새봄 학생",
-    role: '학생',
-    grade: '솔빛초등학교 5학년',
-    content: "컴퓨터 수업을 하며 AI에 대한 사실, 코딩을 만들며 인식 기능을 더 자세히 배운 것 같다. 다음에는 다른 AI를 더 알아보고 싶다.",
-    avatarUrl: 'https://api.dicebear.com/7.x/fun-emoji/svg?seed=S26-22&backgroundColor=d1d4f9&eyes=closed,closed2,cute,love,stars,wink,wink2,glasses&mouth=cute,kissHeart,lilSmile,shy,smileLol,smileTeeth,tongueOut,wideSmile',
     courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
   },
   {
@@ -351,26 +321,6 @@ export const TESTIMONIALS_2026: Testimonial[] = [
     grade: '솔빛초등학교 5학년',
     content: "이번 코딩을 하면서 엔트리도 자유롭고 더 깊게 배워보고 퀵드로우와 같이 즐거운 프로그램도 해봤다. 오늘은 또 AI에 대해 배워보았다. AI는 지금 코딩에 긍정적인 영향과 부정적인 영향을 동시에 끼치고 있다는 사실도 알아버렸다. 6학년에도 이런 시간이 있었으면 좋겠다.",
     avatarUrl: 'https://api.dicebear.com/7.x/fun-emoji/svg?seed=S26-25&backgroundColor=c8f0d0&eyes=closed,closed2,cute,love,stars,wink,wink2,glasses&mouth=cute,kissHeart,lilSmile,shy,smileLol,smileTeeth,tongueOut,wideSmile',
-    courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
-  },
-  {
-    id: "s26-26",
-    year: 2026,
-    name: "장소윤 학생",
-    role: '학생',
-    grade: '솔빛초등학교 5학년',
-    content: "코딩과 인공지능에 대해 잘 알게 되었고, 인공지능을 올바르게 사용하는 방법을 알게 되었습니다.",
-    avatarUrl: 'https://api.dicebear.com/7.x/fun-emoji/svg?seed=S26-26&backgroundColor=ffd5dc&eyes=closed,closed2,cute,love,stars,wink,wink2,glasses&mouth=cute,kissHeart,lilSmile,shy,smileLol,smileTeeth,tongueOut,wideSmile',
-    courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
-  },
-  {
-    id: "s26-27",
-    year: 2026,
-    name: "최유연 학생",
-    role: '학생',
-    grade: '솔빛초등학교 5학년',
-    content: "요즘에 인공지능이 정말 대단하다고 느끼게 되었고 AI를 사용하는 방법 그리고 무엇보다 엔트리에 대하여 잘 알게 되었고 6학년 때 또 하면 좋을 것 같고 선생님한테도 감사합니다.",
-    avatarUrl: 'https://api.dicebear.com/7.x/fun-emoji/svg?seed=S26-27&backgroundColor=b6e3f4&eyes=closed,closed2,cute,love,stars,wink,wink2,glasses&mouth=cute,kissHeart,lilSmile,shy,smileLol,smileTeeth,tongueOut,wideSmile',
     courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
   },
   {
@@ -471,16 +421,6 @@ export const TESTIMONIALS_2026: Testimonial[] = [
     grade: '솔빛초등학교 5학년',
     content: "원래는 나도 AI를 매우 자주 쓰고 매일매일 제대로 뭔지도 모르면서 그냥 단지 프롬프트만 쓰고 있었다. 이번 수업을 통해 AI는 결국 인간이 프로그래밍하여 만든 것이고, AI도 실수를 할 수 있다는 것을 알았다.",
     avatarUrl: 'https://api.dicebear.com/7.x/fun-emoji/svg?seed=S26-37&backgroundColor=c0aedd&eyes=closed,closed2,cute,love,stars,wink,wink2,glasses&mouth=cute,kissHeart,lilSmile,shy,smileLol,smileTeeth,tongueOut,wideSmile',
-    courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
-  },
-  {
-    id: "s26-38",
-    year: 2026,
-    name: "지호 학생",
-    role: '학생',
-    grade: '솔빛초등학교 5학년',
-    content: "인공지능은 좋은 줄만 알았던 내가 바보라니",
-    avatarUrl: 'https://api.dicebear.com/7.x/fun-emoji/svg?seed=S26-38&backgroundColor=ffe9a8&eyes=closed,closed2,cute,love,stars,wink,wink2,glasses&mouth=cute,kissHeart,lilSmile,shy,smileLol,smileTeeth,tongueOut,wideSmile',
     courseTaken: '솔빛초 5학년 AI·코딩 프로젝트'
   },
   {
